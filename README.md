@@ -22,30 +22,19 @@ A clean, responsive Flutter internship journal and progress tracker built with M
 
 | Landing | Login | Register |
 | :---: | :---: | :---: |
-| ![Landing Screen](docs/screenshots/01_landing.png) | ![Login Screen](docs/screenshots/02_login.png) | ![Register Screen](docs/screenshots/03_register.png) |
+| <img src="docs/screenshots/01_landing.png" alt="Landing Screen" width="240" /> | <img src="docs/screenshots/02_login.png" alt="Login Screen" width="240" /> | <img src="docs/screenshots/03_register.png" alt="Register Screen" width="240" /> |
 
-### Core Experience
+### Daily Dashboard & Journal
 
-#### Today Dashboard
-Daily internship status bar, mood check-in, weekly streak tracker, OOTD upload card, interactive task checklist, and quick diary CTA.
+| Today Dashboard | Journal Calendar | Journal Log Detail |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/04_today.png" alt="Today Dashboard" width="240" /> | <img src="docs/screenshots/05_journal_calendar.png" alt="Journal Calendar" width="240" /> | <img src="docs/screenshots/06_journal_detail.png" alt="Journal Log Detail" width="240" /> |
 
-![Today Dashboard](docs/screenshots/04_today.png)
+### Reflection, Analytics & Profile
 
-#### Journal Calendar & Entry Detail
-
-| Journal Calendar | Journal Log Detail |
-| :---: | :---: |
-| ![Journal Calendar](docs/screenshots/05_journal_calendar.png) | ![Journal Log Detail](docs/screenshots/06_journal_detail.png) |
-
-#### Quick Diary & Progress Analytics
-
-| Today's Diary (Quick Entry) | Progress & Analytics |
-| :---: | :---: |
-| ![Quick Diary](docs/screenshots/07_quick_diary.png) | ![Progress & Analytics](docs/screenshots/08_progress.png) |
-
-#### Profile & Settings
-
-![Profile Screen](docs/screenshots/09_profile.png)
+| Today's Diary | Progress & Analytics | Profile & Settings |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/07_quick_diary.png" alt="Quick Diary" width="240" /> | <img src="docs/screenshots/08_progress.png" alt="Progress & Analytics" width="240" /> | <img src="docs/screenshots/09_profile.png" alt="Profile Screen" width="240" /> |
 
 ---
 
