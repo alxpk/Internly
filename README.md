@@ -1,17 +1,126 @@
-# internly
+# Internly — Document Your Journey
 
-A new Flutter project.
+A clean, responsive Flutter internship journal and progress tracker built with Material 3. **Internly** helps student interns log daily activities, track tasks and moods, capture work outfits (OOTD), visualize internship milestones, and prepare structured logbook reports for university submission.
+
+---
+
+## Features
+
+- **Onboarding & Authentication Flow** — Minimalist landing screen with dedicated registration (`Join Internly`) and login (`Welcome Back`) screens with form validation.
+- **Today Dashboard** — Track current internship day progress (`Day 12 of 70`), check in daily mood with AI feedback banner, review weekly consistency (`M–F`), attach a daily work outfit (`Today's OOTD`), and manage an interactive daily task checklist.
+- **Quick Diary Entry** — Structured reflection prompts (*What did you work on?*, *What did you learn?*, *Any challenges?*), work photo attachment, 5-level emoji mood picker, 5-star day rating, and quick voice-dictation action.
+- **Journal Calendar & Log Detail** — Interactive monthly calendar highlighting logged dates, quick access to recent activity, full entry detail view (duration, category, location, supervisor, completion status), and a one-tap **Export for University** PDF action.
+- **Progress & Skill Analytics** — Custom-painted circular completion ring (`Day 29 / 70`), 2×2 key metrics (*Skills learned*, *Entries recorded*, *Tasks completed*, *Current streak*), skill development breakdown (*Technical*, *Communication*, *Teamwork*), and **Ask InternAI** insights.
+- **Intern Profile & Preferences** — Role and status badges, internship period and supervisor details, account settings, and Dark Mode / Weekly Report toggles.
+- **Adaptive Layout** — Automatically adapts between a **mobile bottom navigation bar** (`< 900px`) and a **desktop top navigation bar + multi-column bento grids** (`≥ 900px`), plus a quick-switch navigation drawer.
+
+---
+
+## Screenshots
+
+### Onboarding & Authentication
+
+| Landing | Login | Register |
+| :---: | :---: | :---: |
+| ![Landing Screen](docs/screenshots/01_landing.png) | ![Login Screen](docs/screenshots/02_login.png) | ![Register Screen](docs/screenshots/03_register.png) |
+
+### Core Experience
+
+#### Today Dashboard
+Daily internship status bar, mood check-in, weekly streak tracker, OOTD upload card, interactive task checklist, and quick diary CTA.
+
+![Today Dashboard](docs/screenshots/04_today.png)
+
+#### Journal Calendar & Entry Detail
+
+| Journal Calendar | Journal Log Detail |
+| :---: | :---: |
+| ![Journal Calendar](docs/screenshots/05_journal_calendar.png) | ![Journal Log Detail](docs/screenshots/06_journal_detail.png) |
+
+#### Quick Diary & Progress Analytics
+
+| Today's Diary (Quick Entry) | Progress & Analytics |
+| :---: | :---: |
+| ![Quick Diary](docs/screenshots/07_quick_diary.png) | ![Progress & Analytics](docs/screenshots/08_progress.png) |
+
+#### Profile & Settings
+
+![Profile Screen](docs/screenshots/09_profile.png)
+
+---
+
+## Tech Stack
+
+- **Framework:** [Flutter](https://flutter.dev/) (Material 3, cross-platform mobile, web & desktop)
+- **Language:** Dart (`sdk: ^3.14.0`)
+- **UI Package:** `material_ui` (`^1.1.0`), `cupertino_icons` (`^1.0.8`)
+- **Design System:** Custom calm sage-and-stone theme (`InternlyColors`, `InternlyTextStyles`, `InternlyTheme`) in `lib/theme/internly_theme.dart`
+
+---
+
+## Project Structure
+
+```text
+lib/
+├── main.dart                           # App entry point & named route table
+├── theme/
+│   └── internly_theme.dart             # Color tokens, typography scale, shadows & ThemeData
+└── screens/
+    ├── landing_screen.dart             # Welcome / entry screen
+    ├── login_screen.dart               # Sign-in form
+    ├── register_screen.dart            # Account creation form
+    ├── home_shell.dart                 # Adaptive navigation shell (top bar, bottom nav & drawer)
+    ├── today_screen.dart               # Daily status, mood, weekly tracker, OOTD & tasks
+    ├── journal_calendar_screen.dart    # Monthly logbook calendar & university export
+    ├── journal_detail_screen.dart      # Individual journal log details & metadata
+    ├── quick_diary_screen.dart         # Structured daily diary reflection form
+    ├── progress_screen.dart            # Progress ring, metrics & skill bars
+    └── profile_screen.dart             # Intern profile, internship details & preferences
+test/
+└── widget_test.dart                    # End-to-end widget navigation flow test
+```
+
+---
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+- [Flutter SDK](https://docs.flutter.dev/get-started/install) installed and added to `PATH`
+- An emulator, connected mobile device, desktop target, or Chrome/Edge browser
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Run Locally
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/alxpk/Internly.git
+   cd Internly
+   ```
+
+2. **Install dependencies**
+   ```bash
+   flutter pub get
+   ```
+
+3. **Run the app**
+   ```bash
+   # Mobile / default connected device
+   flutter run
+
+   # Web (Chrome)
+   flutter run -d chrome
+
+   # Windows desktop (requires Visual Studio C++ desktop workload)
+   flutter run -d windows
+   ```
+
+4. **Run widget tests**
+   ```bash
+   flutter test
+   ```
+
+---
+
+## Current Status
+
+This repository currently showcases the complete interactive **UI/UX prototype** with local in-memory state and sample data. Planned next steps include backend authentication, persistent cloud/local storage, real image picker integration, and PDF generation for university logbooks.
